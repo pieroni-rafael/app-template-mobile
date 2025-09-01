@@ -1,0 +1,22 @@
+{
+  "projects": {
+    "default": "ai-coach-83bc4"
+  },
+  "targets": {
+    "aicoach-83bc4": {
+      "hosting": {
+        "ai-coach-pwa": [
+          "ai-coach-pwa"
+        ]
+      }
+    },
+    "ai-coach-2ee59": {
+      "hosting": {
+        "ai-coach-pwa": [
+          "ai-coach-pwa"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
